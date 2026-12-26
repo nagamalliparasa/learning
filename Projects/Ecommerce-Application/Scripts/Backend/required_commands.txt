@@ -1,0 +1,36 @@
+py -3.11 -m venv .venv --> start virtual environment
+
+.\.venv\Scripts\Activate.ps1 --> to activate environment
+
+
+Requirements: 
+python -m pip install --upgrade pip
+
+pip install "Django>=5.2,<5.3"
+pip install "mssql-django==1.8.0"
+pip install djangorestframework
+pip install djangorestframework-simplejwt
+pip install django-filter
+pip install django-environ
+pip install drf-spectacular
+pip install pytest pytest-django
+
+
+pip freeze > requirements.txt --> to save all the required libraries
+
+
+django-admin startproject config . --> to create manage.py file inside of the current folder
+
+Services that are required:
+python manage.py startapp accounts
+python manage.py startapp customers
+python manage.py startapp sellers
+python manage.py startapp catalog
+python manage.py startapp inventory
+python manage.py startapp cart
+python manage.py startapp orders
+python manage.py startapp payments
+python manage.py startapp delivery
+python manage.py startapp returns
+python manage.py startapp reviews
+python manage.py startapp common

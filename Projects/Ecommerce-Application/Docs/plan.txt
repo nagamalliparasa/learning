@@ -1,0 +1,306 @@
+Project: E-Commerce Analytics Platform – End-to-End Data Engineering
+100% free and open-source development approach
+We'll build an e-commerce platform similar to Amazon or Flipkart using your preferred stack:
+- Frontend: Angular
+- Backend: Django + Django REST Framework
+- Transactional database: Microsoft SQL Server
+- Data processing: Apache Spark / PySpark
+We'll use free and open-source tools wherever possible. We won't depend on paid cloud services, paid APIs, subscriptions, or commercial datasets.
+
+The goal is to build something that demonstrates how a real e-commerce company collects transactional data, processes it, stores historical information, and uses it to make business decisions.
+
+1. What exactly are we building?
+
+Our application will have three main interfaces.
+
+Customer application
+- Register and log in.
+- Browse and search products.
+- Add products to cart.
+- Place orders.
+- Make simulated payments.
+- Track orders.
+- Submit reviews.
+- Request returns.
+Seller application
+- Register as a seller.
+- Add and update products.
+- Manage inventory.
+- View orders.
+- Manage order fulfillment.
+- View sales performance.
+Admin application
+- Manage customers and sellers.
+- Approve sellers and products.
+- Monitor orders and payments.
+- Manage categories.
+- Monitor suspicious transactions.
+- View business analytics.
+The application will generate the data. Our data engineering platform will capture and transform that data.
+
+2. Steps I recommend following
+I would divide the project into 15 phases. We will complete each phase before moving to the next.
+Project roadmap
+15 phases · Application development → Data engineering → Analytics → Production
+1. Phase 1 – Requirement gathering and business understanding
+   - Define business objectives.
+   - Identify users and their responsibilities.
+   - Define functional and non-functional requirements.
+   - Identify business questions.
+   - Define application workflows.
+   Start here
+2. Phase 2 – System architecture and technology selection
+   - Understand frontend/backend communication.
+   - Design application architecture.
+   - Design data flow.
+   - Decide database architecture.
+   - Design batch and streaming architecture.
+3. Phase 3 – Database design (SQL Server)
+   - Identify entities and relationships.
+   - Create ER diagrams.
+   - Design normalized tables.
+   - Define primary and foreign keys.
+   - Add indexes and constraints.
+   - Implement transactions and audit columns.
+   Deliverable: Complete OLTP database.
+4. Phase 4 – Backend development (Django)
+   - Project structure.
+   - Django models.
+   - Django REST Framework.
+   - Authentication and authorization.
+   - API development.
+   - Business logic and validations.
+   - Unit testing.
+   Deliverable: Fully functional backend APIs.
+5. Phase 5 – Frontend development (Angular)
+   - Project structure.
+   - Routing and components.
+   - Authentication.
+   - Product catalog.
+   - Cart and checkout.
+   - Customer, seller and admin dashboards.
+   - API integration.
+   Deliverable: Working e-commerce application.
+6. Phase 6 – Generate realistic transactional data
+   - Customers and sellers.
+   - Products and categories.
+   - Orders and order items.
+   - Payments and refunds.
+   - Inventory movements.
+   - Returns and reviews.
+   Also create a synthetic historical dataset to test large-volume pipelines.
+7. Phase 7 – Data ingestion
+   - Full load.
+   - Incremental load.
+   - Watermark-based extraction.
+   - JDBC ingestion.
+   - API-based ingestion.
+   - File-based ingestion.
+   Deliverable: Application data flowing into analytical storage.
+8. Phase 8 – Data Lakehouse implementation
+   - Understand Data Lake vs Data Warehouse vs Lakehouse.
+   - Parquet.
+   - Delta Lake.
+   - Bronze layer.
+   - Silver layer.
+   - Gold layer.
+   Deliverable: Complete Medallion Architecture.
+9. Phase 9 – Batch data processing
+   - PySpark DataFrames.
+   - Spark SQL.
+   - Joins and aggregations.
+   - Deduplication.
+   - Data validation.
+   - Incremental transformations.
+   - Partitioning and optimization.
+   Deliverable: Reliable batch processing pipelines.
+10. Phase 10 – Data warehouse modeling
+    - Star schema.
+    - Snowflake schema.
+    - Fact and dimension tables.
+    - SCD Type 1 and Type 2.
+    - Surrogate keys.
+    - Historical tracking.
+    Deliverable: Business-ready analytical models.
+11. Phase 11 – Real-time data engineering
+    - Event-driven architecture.
+    - Kafka.
+    - Debezium.
+    - SQL Server CDC.
+    - Spark Structured Streaming.
+    - Event-time processing.
+    - Window aggregations.
+    - Late and duplicate events.
+    Deliverable: Real-time sales and inventory analytics.
+12. Phase 12 – Workflow orchestration
+    - Apache Airflow.
+    - DAG development.
+    - Dependencies.
+    - Retries.
+    - Backfills.
+    - Scheduling.
+    - Failure handling.
+    Deliverable: Automated pipelines.
+13. Phase 13 – Business intelligence
+    - Sales dashboard.
+    - Revenue dashboard.
+    - Customer analytics.
+    - Inventory analytics.
+    - Seller analytics.
+    - Returns and payment analytics.
+    Deliverable: Business insights using Power BI or a free alternative.
+14. Phase 14 – Advanced analytics and machine learning
+    - Customer segmentation.
+    - Product recommendation.
+    - Fraud detection.
+    - Customer churn prediction.
+    - Sales forecasting.
+    Deliverable: ML-powered business intelligence.
+15. Phase 15 – Testing, deployment and production engineering
+    - Docker.
+    - CI/CD.
+    - Logging and monitoring.
+    - Data quality monitoring.
+    - Security.
+    - Performance optimization.
+    - Deployment.
+    Deliverable: Portfolio-ready end-to-end project.
+
+3. Free tools and resources we will use
+Here is the technology selection I recommend. Our development should not require a credit card.
+Category	Free tool	What we use it for
+Frontend	Angular	Web application
+Backend	Django	APIs and business logic
+API framework	Django REST Framework	REST APIs
+Database	SQL Server Developer / Express	Transactional database
+Programming	Python	Backend and data engineering
+Processing	Apache Spark	Batch and streaming
+Storage	Apache Parquet	Analytical files
+Table format	Delta Lake OSS	Lakehouse tables
+Messaging	Apache Kafka	Event streaming
+CDC	Debezium	Database change capture
+Orchestration	Apache Airflow	Pipeline scheduling
+Transformation	SQL + PySpark	Data transformation
+Version control	Git + GitHub	Source code
+Containers	Docker / Podman	Local environment
+BI	Metabase OSS	Analytics dashboards
+Testing	Pytest	Backend and pipeline tests
+
+Important licensing and cost distinctions
+- SQL Server Developer is free for development and testing, not production. SQL Server Express is also free, with resource limitations.
+- Apache Spark, Kafka, Airflow, Debezium and Delta Lake are open-source. Running them locally is free, although they consume hardware resources.
+- Metabase Open Source is free to self-host.
+- Power BI Desktop is free for local report creation, but sharing and collaboration generally require paid licensing.
+- GitHub offers free private repositories and a limited free Actions allowance.
+- Databricks Free Edition can be useful for learning, but it has usage and feature restrictions. It won't be a requirement for our core project.
+4. Costly tools we can upgrade to later
+We will deliberately avoid these for now. However, learning their free/open-source equivalents will make it easier to transition to enterprise environments.
+Free tool we learn	Enterprise / paid alternative
+Apache Spark	Databricks Premium / Enterprise
+Apache Kafka	Confluent Cloud, Amazon MSK
+Debezium	Managed CDC platforms, Fivetran
+Apache Airflow	AWS MWAA, Google Cloud Composer
+Delta Lake OSS	Managed Databricks Lakehouse
+Local Parquet storage	AWS S3, Azure Data Lake Storage
+SQL Server Developer	SQL Server Standard / Enterprise
+Metabase OSS	Power BI Pro, Tableau
+Self-hosted dbt Core	dbt Cloud
+Docker / Podman	Managed Kubernetes services
+GitHub Actions free allowance	Expanded CI/CD plans
+Local monitoring	Datadog, New Relic
+
+A distinction worth remembering: Spark, Kafka and Airflow are not inherently paid technologies. Their managed cloud offerings, infrastructure and enterprise features are what generally introduce costs.
+Recommended free versus paid progression
+Stage 1 – Build everything without paying
+₹0 software cost
+- Local SQL Server Developer.
+- Angular and Django.
+- Local PySpark.
+- Parquet and Delta Lake.
+- Kafka and Debezium.
+- Airflow.
+- Metabase.
+
+Stage 2 – Experience cloud platforms
+Free-tier / quota-dependent
+- Databricks Free Edition.
+- Cloud storage free allowances.
+- GitHub Actions.
+- Cloud deployment free allowances.
+Databricks Free Edition has compute quotas and is intended for non-commercial learning, not production workloads. 
+Databricks on Google Cloud+1
+
+
+Stage 3 – Enterprise upgrade
+Paid
+- Managed Databricks.
+- Managed Kafka.
+- Managed Airflow.
+- Azure Data Lake.
+- Power BI Pro.
+- Cloud database services.
+You can explore Power BI Desktop for free locally; report sharing through the service has licensing requirements. 
+Microsoft Power Platform+1
+
+
+5. Business analytics and machine learning scope
+We will make sure all the business requirements you listed are actually implemented.
+Module	What we will implement
+Customer analytics	Customer segmentation, CLV, repeat purchases
+Sales analytics	Real-time revenue, daily/monthly sales
+Payment analytics	Successful, failed and refunded payments
+Inventory analytics	Stock levels, stock movements, low-stock alerts
+Seller analytics	Seller revenue, order fulfillment, ratings
+Returns analytics	Return percentage, reasons, refund analysis
+Product recommendations	Product similarity and collaborative filtering
+Fraud detection	Suspicious transaction classification
+
+For the ML components, we can use free Python libraries such as scikit-learn, pandas and NumPy. We do not need paid AI APIs.
+6. A few engineering decisions before implementation
+I want us to follow these principles throughout the project:
+1. Never rely only on manually prepared CSV files. Application transactions must generate the primary data.
+2. Implement both batch and real-time pipelines.
+3. Maintain historical records, not just the latest state.
+4. Design pipelines to handle duplicate records, failures and reruns.
+5. Include data quality checks at every important stage.
+6. Maintain separate application and analytical data models.
+7. Document every architectural decision.
+8. Write code in reusable modules rather than putting everything into one notebook.
+One practical constraint: your laptop has 8 GB RAM, so we should develop incrementally, use small datasets initially, and avoid running Spark, Kafka, Airflow and SQL Server simultaneously until we optimize the environment. 
+
+7. What we will produce at the end
+Final project deliverables
+- [ ] Complete Angular e-commerce application.
+- [ ] Django REST API backend.
+- [ ] SQL Server transactional database.
+- [ ] Database ER diagram and documentation.
+- [ ] Batch ingestion pipelines.
+- [ ] CDC and streaming pipelines.
+- [ ] Bronze, Silver and Gold lakehouse.
+- [ ] Dimensional data warehouse.
+- [ ] Airflow DAGs.
+- [ ] Real-time analytics.
+- [ ] Customer segmentation model.
+- [ ] Product recommendation model.
+- [ ] Fraud detection model.
+- [ ] Business intelligence dashboards.
+- [ ] Docker-based deployment.
+- [ ] GitHub repository with documentation.
+
+8. Where we should start
+I recommend that we don't write code immediately.
+
+Our first phase should be Requirement Gathering and Business Understanding.
+
+We will create these documents:
+1. Project overview and business objectives.
+2. Stakeholder identification.
+3. Functional requirements.
+4. Non-functional requirements.
+5. Customer, seller and admin workflows.
+6. Business questions and KPIs.
+7. Data entities and expected data generation.
+8. Project scope and implementation boundaries.
+Then we'll proceed to the system architecture and database design.
+
+My proposed approach: We will treat this as a real company project. Every phase will have requirements, design, implementation, testing, documentation and a working deliverable.
