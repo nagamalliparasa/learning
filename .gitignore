@@ -1,0 +1,26 @@
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Spark
+spark-warehouse/
+metastore_db/
+
+# OS
+.DS_Store
+Thumbs.db
